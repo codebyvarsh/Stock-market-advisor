@@ -35,6 +35,12 @@ Developed by a team of four with a shared interest in financial literacy and AI-
 - Simulation mode for practice trading
 - Scam detection for suspicious stock patterns
 
+
+# Example: Generating beginner advice
+def generate_advice(user):
+    if user['experience'] == 'beginner':
+        return "Start with low-risk index funds and avoid volatile stocks."
+
 ---
 # SYNTAX SQUAD.
 
