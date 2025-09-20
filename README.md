@@ -2,31 +2,44 @@
 StockWise is an AI-powered stock market consultant designed for beginners. It simplifies investing by collecting user experience, financial background, and asset details, then offers personalized, real-time guidance based on user. 
 
 
-# 📊 StockWise: AI-Powered Stock Market Consultant for Beginners
+# 📊 StockWise: AI Stock Consultant for Beginners
 
-**StockWise** is an intelligent assistant designed to simplify stock market engagement for beginners. It provides personalized guidance based on user experience, financial background, and trading behavior—making investing more accessible and informed.
+**StockWise** is a beginner-friendly AI assistant that simplifies stock market decisions. It guides users based on their experience, financial background, and trading behavior—making investing less intimidating and more informed.
 
-## 🚀 Features
+## 💡 What It Does
 
-- **User Onboarding**: Collects key details such as experience level, stock holdings, and financial goals
-- **Behavior Tracking**: Monitors user interactions with the market to understand trading patterns
-- **Contextual Advice**: Offers simplified, real-time suggestions tailored to the user's journey
-- **Beginner-Friendly Interface**: Designed to reduce complexity and build confidence in stock decisions
+- Helps users understand the stock market through personalized advice
+- Asks onboarding questions about experience, assets, and financial goals
+- Tracks user actions while they engage with stocks
+- Gives simple, real-time suggestions to guide decisions
+
+## 🎯 Why It Matters
+
+Stock trading can be overwhelming for beginners. StockWise bridges that gap by offering clear, contextual advice without jargon—empowering users to learn and invest confidently.
+
+## 🧩 How It Works
+
+1. **User Onboarding**: Collects basic info like experience level and financial goals
+2. **Behavior Tracking**: Observes user interactions with stocks
+3. **Advice Engine**: Offers simple tips based on user behavior and profile
+
+## 🔐 Ethics & Privacy
+
+User data is handled responsibly and used only to improve the advice experience. No sensitive information is stored or shared.
+
+## 🚀 Future Plans
+
+- Add goal-based investing (e.g., “save for a laptop in 6 months”)
+- Detect user risk profile and tailor advice
+- Include a simulation mode for practice trading
+- Flag suspicious or scammy stock patterns
 
 
-## 📈 How It Works
-
-1. **Initial Setup**: Users provide basic information about their stock experience and financial background
-2. **Engagement Monitoring**: The system observes user actions such as viewing, buying, or selling stocks
-3. **Advice Generation**: Based on tracked behavior, the agent delivers simple, actionable tips to guide decisions
-
-## 🔒 Privacy & Ethics
-
-StockWise is designed with user privacy in mind. Financial data is handled securely and used solely to enhance the user experience.
 
 ## 👥 Team
 
 Developed by a team of four with a shared interest in financial literacy and AI-driven solutions. This project was built as part of a hackathon initiative focused on practical impact and accessibility.
+
 
 ## 📌 Future Enhancements
 
